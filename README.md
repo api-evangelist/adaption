@@ -72,14 +72,47 @@ Adaption (Adaption Labs) is a San Francisco AI research company building adaptiv
 
 Everything profiled for Adaption is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/adaption/](https://apis.io/providers/adaption/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (12)
 
 - [Adaption Datasets API](https://apis.io/apis/adaption/adaption-datasets-api/) — Create, list, run, evaluate, download, and publish adaptive datasets.
 - [Adaption Upload API](https://apis.io/apis/adaption/adaption-upload-api/) — Pre-signed direct-to-S3 upload lifecycle for file-sourced datasets.
+- [Adaption Autoscientist API](https://apis.io/apis/adaption/adaption-autoscientist-api/) — The autoscientist API from Adaption, for autoscientist.
+- [Adaption Dataset API](https://apis.io/apis/adaption/adaption-dataset-api/) — The Dataset API from Adaption, for dataset.
+- [Adaption Invent API](https://apis.io/apis/adaption/adaption-invent-api/) — The invent API from Adaption, for invent.
+- [Adaption Leaderboard API](https://apis.io/apis/adaption/adaption-leaderboard-api/) — The leaderboard API from Adaption, for leaderboard.
+- [Adaption Models API](https://apis.io/apis/adaption/adaption-models-api/) — The models API from Adaption, for models.
+- [Adaption Responses API](https://apis.io/apis/adaption/adaption-responses-api/) — The responses API from Adaption, for responses.
+- [Adaption Stacks API](https://apis.io/apis/adaption/adaption-stacks-api/) — The stacks API from Adaption, for stacks.
+- [Adaption Tools API](https://apis.io/apis/adaption/adaption-tools-api/) — The tools API from Adaption, for tools.
+- [Adaption Training Models API](https://apis.io/apis/adaption/adaption-training-models-api/) — The training-models API from Adaption, for training-models.
+- [Adaption Chat Completions API](https://apis.io/apis/adaption/adaption-chat-completions-api/) — The Chat Completions API from Adaption, for chat completions.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Adaption Agentic Access](https://apis.io/agentic-access/adaption/adaption-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Dataset](https://apis.io/schemas/adaption/adaption-dataset/)
+- [DatasetCreateResponse](https://apis.io/schemas/adaption/adaption-dataset-create-response/)
+- [DatasetGetEvaluationResponse](https://apis.io/schemas/adaption/adaption-dataset-get-evaluation-response/)
+- [DatasetListItem](https://apis.io/schemas/adaption/adaption-dataset-list-item/)
+- [DatasetRunParams](https://apis.io/schemas/adaption/adaption-dataset-run-params/)
+- [DatasetRunResponse](https://apis.io/schemas/adaption/adaption-dataset-run-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Adaption Context](https://apis.io/jsonld/adaption/adaption-context/)
 
 #### Collections (2)
 
@@ -94,10 +127,11 @@ Spectral rulesets for the provider's contracts.
 
 - [Adaption API Rules](https://apis.io/rules/adaption/adaption-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Adaption Authentication](https://apis.io/security/adaption/adaption-authentication/)
 - [Adaption Domain Security](https://apis.io/security/adaption/adaption-domain-security/)
 
 ## Where to find this API
@@ -113,21 +147,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Blog](https://adaptionlabs.ai/blog)
 - [Terms of service](https://adaptionlabs.ai/terms-of-service)
 - [Privacy policy](https://adaptionlabs.ai/privacy-policy)
+- [GitHub](https://github.com/adaptionlabs)
 
 ## API Evangelist rating
 
-**Kin Score 36.6** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 35.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 48.7 |
+| Contract quality | 55.0 |
 | Contract governance | 13.6 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 45.2 |
 | Access clarity | 27.7 |
 
-**Agent readiness 29.7** — agent-ready
+**Agent readiness 45.2** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -135,7 +170,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
@@ -146,9 +181,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
@@ -156,6 +191,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
