@@ -75,7 +75,6 @@ Everything profiled for Adaption is published on APIs.io rather than in this rep
 ### APIs (12)
 
 - [Adaption Datasets API](https://apis.io/apis/adaption/adaption-datasets-api/) — Create, list, run, evaluate, download, and publish adaptive datasets.
-- [Adaption Upload API](https://apis.io/apis/adaption/adaption-upload-api/) — Pre-signed direct-to-S3 upload lifecycle for file-sourced datasets.
 - [Adaption Autoscientist API](https://apis.io/apis/adaption/adaption-autoscientist-api/) — The autoscientist API from Adaption, for autoscientist.
 - [Adaption Dataset API](https://apis.io/apis/adaption/adaption-dataset-api/) — The Dataset API from Adaption, for dataset.
 - [Adaption Invent API](https://apis.io/apis/adaption/adaption-invent-api/) — The invent API from Adaption, for invent.
@@ -85,6 +84,7 @@ Everything profiled for Adaption is published on APIs.io rather than in this rep
 - [Adaption Stacks API](https://apis.io/apis/adaption/adaption-stacks-api/) — The stacks API from Adaption, for stacks.
 - [Adaption Tools API](https://apis.io/apis/adaption/adaption-tools-api/) — The tools API from Adaption, for tools.
 - [Adaption Training Models API](https://apis.io/apis/adaption/adaption-training-models-api/) — The training-models API from Adaption, for training-models.
+- [Adaption Main API](https://apis.io/apis/adaption/adaption-main-api/) — Core public API for Adaption platform.
 - [Adaption Chat Completions API](https://apis.io/apis/adaption/adaption-chat-completions-api/) — The Chat Completions API from Adaption, for chat completions.
 
 ### Published properties
@@ -97,16 +97,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Adaption Agentic Access](https://apis.io/agentic-access/adaption/adaption-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (36)
 
 The data models the API reads and writes.
 
+- [ChatCompletionChunkDto](https://apis.io/schemas/adaption/adaption-chat-completion-chunk-dto/)
+- [ChatCompletionDto](https://apis.io/schemas/adaption/adaption-chat-completion-dto/)
+- [CreateChatCompletionDto](https://apis.io/schemas/adaption/adaption-create-chat-completion-dto/)
+- [CreateInventedDatasetDto](https://apis.io/schemas/adaption/adaption-create-invented-dataset-dto/)
+- [CreateResponseDto](https://apis.io/schemas/adaption/adaption-create-response-dto/)
 - [Dataset](https://apis.io/schemas/adaption/adaption-dataset/)
 - [DatasetCreateResponse](https://apis.io/schemas/adaption/adaption-dataset-create-response/)
 - [DatasetGetEvaluationResponse](https://apis.io/schemas/adaption/adaption-dataset-get-evaluation-response/)
 - [DatasetListItem](https://apis.io/schemas/adaption/adaption-dataset-list-item/)
 - [DatasetRunParams](https://apis.io/schemas/adaption/adaption-dataset-run-params/)
 - [DatasetRunResponse](https://apis.io/schemas/adaption/adaption-dataset-run-response/)
+- [LeaderboardOverviewResponseDto](https://apis.io/schemas/adaption/adaption-leaderboard-overview-response-dto/)
+- [LeaderboardResponseDto](https://apis.io/schemas/adaption/adaption-leaderboard-response-dto/)
+- [ListModelsResponseDto](https://apis.io/schemas/adaption/adaption-list-models-response-dto/)
+- [ListToolsResponseDto](https://apis.io/schemas/adaption/adaption-list-tools-response-dto/)
+- [PublicAugmentDto](https://apis.io/schemas/adaption/adaption-public-augment-dto/)
+- [PublicAugmentResponseDto](https://apis.io/schemas/adaption/adaption-public-augment-response-dto/)
+- [PublicAutoScientistRunDto](https://apis.io/schemas/adaption/adaption-public-auto-scientist-run-dto/)
+- [PublicAutoScientistRunListDto](https://apis.io/schemas/adaption/adaption-public-auto-scientist-run-list-dto/)
+- [PublicCreateAutoScientistRunDto](https://apis.io/schemas/adaption/adaption-public-create-auto-scientist-run-dto/)
+- [PublicCreateStackDto](https://apis.io/schemas/adaption/adaption-public-create-stack-dto/)
+- [PublicExpandResponseDto](https://apis.io/schemas/adaption/adaption-public-expand-response-dto/)
+- [PublicExtendTrajectoriesResponseDto](https://apis.io/schemas/adaption/adaption-public-extend-trajectories-response-dto/)
+- [PublicInventDomainsResponseDto](https://apis.io/schemas/adaption/adaption-public-invent-domains-response-dto/)
+- [PublicInventedDatasetDto](https://apis.io/schemas/adaption/adaption-public-invented-dataset-dto/)
+- …and 11 more published on APIs.io
 
 #### JSON-LD (1)
 
